@@ -9,5 +9,34 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-230306-CF9B-EuclideanRamseyIrrationalSpacings",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "For a positive irrational ratio, arbitrarily large compatible spacings hit the open red interval and the fixed blue residue.",
+          "title": "Interval selection for irrational squared ratios",
+          "value": "Interval selection for irrational squared ratios."
+        },
+        "zh": {
+          "statement": "对正无理比值，存在任意大的相容间距，分别落入红色开区间与指定的蓝色剩余类。",
+          "title": "无理平方比的区间选择",
+          "value": "无理平方比的区间选择。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Hei Chun Leung",
+          "Chi Hoi Yip"
+        ],
+        "locator": "Lemma 2.7, page 5",
+        "path": "README.md",
+        "prior_credit": "The cited paper proves this statement using the methods at the given locator.",
+        "revision": "171c95991a188e99b89df37c79799acfcc4976dd",
+        "sha256": "7d708c781e89ba2780878cd1d15fc754b1ae15d635e7179c59f7b6dd8f37ceb0"
+      },
+      "state": "preparing",
+      "target_digest": "bbe8a49063af417b7807eee97dca1cca252c2cd250281186a8b9a8cdee687d6c"
+    }
+  }
 }
