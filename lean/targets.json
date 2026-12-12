@@ -24,6 +24,30 @@
           "value": "无理平方比的区间选择。"
         }
       },
+      "review": {
+        "boundary_cases": "Check positive dimensions and lengths and the endpoints included by each exact source definition.",
+        "correspondence": {
+          "conclusion": "For a positive irrational ratio, arbitrarily large compatible spacings hit the open red interval and the fixed blue residue.",
+          "correspondence": "The frozen target is the closed declaration ramseyIrrationalSpacings.",
+          "definitions": "Progressions are indexed by their finite length. Squared spacings and circular gaps are those in the cited section.",
+          "hypotheses": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+          "reviewer": "site-review-R1CdS35XOkqFqhhWDOHu31hjKtSsoRS-b53lC8yCZUY",
+          "scope": "Lemma 2.7, page 5",
+          "source_statement": "Lemma 2.7. Let $T>0$, $0<A<B<T$, and $u_{0}>0$. If $q>0$ is irrational, then there exist arbitrarily large positive numbers $R,U$ such that $R\\in(A,B)\\pmod{T},\\qquad U\\in u_{0}+T\\mathbb{Z},\\qquad U=qR.$"
+        },
+        "dependencies": "The admitted Mathlib real, finite-set and Euclidean-space definitions.",
+        "domains": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+        "evidence": {
+          "audit_sha256": "c718f0f60ff77ad8d60ea4ab0ac56cff69eaaa50ee78dc67abee39a21d94f15e",
+          "owner_pull_request": 1,
+          "proposal_sha256": "328c29b49eb0a476b7709e69d538978f993f7f4ef38c936f4a31417c1b9a5130"
+        },
+        "nonvacuity": "The paper specifies nonempty input ranges for the displayed proposition.",
+        "preparer": "site-publication-171c95991a188e99b89df37c79799acfcc4976dd",
+        "reviewer": "site-review-R1CdS35XOkqFqhhWDOHu31hjKtSsoRS-b53lC8yCZUY",
+        "source_sha256": "7d708c781e89ba2780878cd1d15fc754b1ae15d635e7179c59f7b6dd8f37ceb0",
+        "target_digest": "bbe8a49063af417b7807eee97dca1cca252c2cd250281186a8b9a8cdee687d6c"
+      },
       "source": {
         "authors": [
           "Hei Chun Leung",
@@ -35,7 +59,7 @@
         "revision": "171c95991a188e99b89df37c79799acfcc4976dd",
         "sha256": "7d708c781e89ba2780878cd1d15fc754b1ae15d635e7179c59f7b6dd8f37ceb0"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "bbe8a49063af417b7807eee97dca1cca252c2cd250281186a8b9a8cdee687d6c"
     }
   }
