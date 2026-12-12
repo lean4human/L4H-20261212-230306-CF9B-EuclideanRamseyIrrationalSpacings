@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Endpoints are excluded for the red interval. Very large bounds are allowed because every tail of the irrational rotation is dense.",
+      "clause": "source-claim",
+      "conclusion": "The two spacings are positive, exceed the shared arbitrary bound, meet the respective congruences, and have the exact given ratio.",
+      "definitions": "Congruence places the red spacing in an open interval modulo the period and the blue spacing in the class of the singleton.",
+      "dependencies": "The model uses real irrationality, open intervals and additive integer shifts. The proof uses density of irrational fractional parts.",
+      "hypotheses": "The endpoints are strictly ordered inside a positive period, the blue base and the ratio are positive, and the ratio is irrational.",
+      "nonvacuity": "One can take period four, interval from one to two, positive blue base one and ratio square root of two.",
+      "quantifiers": "For every admissible period, interval, blue base value and irrational ratio, every real lower bound has a compatible pair above it.",
+      "scope_and_credit": "Leung and Yip give Lemma 2.7. The formal statement records its application of irrational rotation density to squared spacings.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "328c29b49eb0a476b7709e69d538978f993f7f4ef38c936f4a31417c1b9a5130",
+  "repository": "lean4human/L4H-20261212-230306-CF9B-EuclideanRamseyIrrationalSpacings",
+  "reviewer_operation": "site-review-R1CdS35XOkqFqhhWDOHu31hjKtSsoRS-b53lC8yCZUY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Page 5 Lemma 2.7 requires arbitrarily large positive red and blue squared spacings. The Lean parameter bound captures simultaneous unboundedness and the open red interval.",
+  "source_digest": "7d708c781e89ba2780878cd1d15fc754b1ae15d635e7179c59f7b6dd8f37ceb0",
+  "target_id": "proposition"
+}

@@ -1,0 +1,76 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Lemma 2.7. Let $T>0$, $0<A<B<T$, and $u_{0}>0$. If $q>0$ is irrational, then there exist arbitrarily large positive numbers $R,U$ such that $R\\in(A,B)\\pmod{T},\\qquad U\\in u_{0}+T\\mathbb{Z},\\qquad U=qR.$",
+      "id": "source-claim",
+      "lean_fragment": "def ramseyIrrationalSpacings : Prop :=\n  ∀ T A B u₀ q : ℝ, 0 < A → A < B → B < T → 0 < u₀ → 0 < q → Irrational q →\n    ∀ bound : ℝ, ∃ R U : ℝ, 0 < R ∧ 0 < U ∧ bound < R ∧ bound < U ∧\n      ramseyCongruentToInterval T R (Set.Ioo A B) ∧\n      ramseyCongruentToInterval T U {u₀} ∧ U = q*R",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-171c95991a188e99b89df37c79799acfcc4976dd",
+  "reading": {
+    "en": {
+      "contribution": "The proposition freezes the stated conclusion and its applicable range.",
+      "credit": "The cited paper proves this statement using the methods at the given locator.",
+      "motivation": "Interval selection for irrational squared ratios.",
+      "statement": "For a positive irrational ratio, arbitrarily large compatible spacings hit the open red interval and the fixed blue residue.",
+      "title": "Interval selection for irrational squared ratios"
+    },
+    "zh": {
+      "contribution": "固定原文结论及其适用范围。",
+      "credit": "原论文在所列位置给出陈述与证明。",
+      "motivation": "无理平方比的区间选择。",
+      "statement": "对正无理比值，存在任意大的相容间距，分别落入红色开区间与指定的蓝色剩余类。",
+      "title": "无理平方比的区间选择"
+    }
+  },
+  "repository": "lean4human/L4H-20261212-230306-CF9B-EuclideanRamseyIrrationalSpacings",
+  "review_scope": {
+    "boundary_cases": "Check positive dimensions and lengths and the endpoints included by each exact source definition.",
+    "correspondence": {
+      "conclusion": "For a positive irrational ratio, arbitrarily large compatible spacings hit the open red interval and the fixed blue residue.",
+      "correspondence": "The frozen target is the closed declaration ramseyIrrationalSpacings.",
+      "definitions": "Progressions are indexed by their finite length. Squared spacings and circular gaps are those in the cited section.",
+      "hypotheses": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+      "reviewer": "site-review-R1CdS35XOkqFqhhWDOHu31hjKtSsoRS-b53lC8yCZUY",
+      "scope": "Lemma 2.7, page 5",
+      "source_statement": "Lemma 2.7. Let $T>0$, $0<A<B<T$, and $u_{0}>0$. If $q>0$ is irrational, then there exist arbitrarily large positive numbers $R,U$ such that $R\\in(A,B)\\pmod{T},\\qquad U\\in u_{0}+T\\mathbb{Z},\\qquad U=qR.$"
+    },
+    "dependencies": "The admitted Mathlib real, finite-set and Euclidean-space definitions.",
+    "domains": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+    "nonvacuity": "The paper specifies nonempty input ranges for the displayed proposition.",
+    "preparer": "site-publication-171c95991a188e99b89df37c79799acfcc4976dd",
+    "reviewer": "site-review-R1CdS35XOkqFqhhWDOHu31hjKtSsoRS-b53lC8yCZUY",
+    "source_sha256": "7d708c781e89ba2780878cd1d15fc754b1ae15d635e7179c59f7b6dd8f37ceb0",
+    "target_digest": "bbe8a49063af417b7807eee97dca1cca252c2cd250281186a8b9a8cdee687d6c"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Hei Chun Leung",
+      "Chi Hoi Yip"
+    ],
+    "locator": "Lemma 2.7, page 5",
+    "path": "README.md",
+    "prior_credit": "The cited paper proves this statement using the methods at the given locator.",
+    "revision": "171c95991a188e99b89df37c79799acfcc4976dd",
+    "sha256": "7d708c781e89ba2780878cd1d15fc754b1ae15d635e7179c59f7b6dd8f37ceb0"
+  },
+  "source_digest": "7d708c781e89ba2780878cd1d15fc754b1ae15d635e7179c59f7b6dd8f37ceb0",
+  "sources": {
+    "README.md": {
+      "sha256": "7d708c781e89ba2780878cd1d15fc754b1ae15d635e7179c59f7b6dd8f37ceb0"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef ramseyCongruentToInterval (t v : ℝ) (bounds : Set ℝ) : Prop :=\n  ∃ x ∈ bounds, ∃ z : ℤ, v = x + z*t\n\ndef ramseyIrrationalSpacings : Prop :=\n  ∀ T A B u₀ q : ℝ, 0 < A → A < B → B < T → 0 < u₀ → 0 < q → Irrational q →\n    ∀ bound : ℝ, ∃ R U : ℝ, 0 < R ∧ 0 < U ∧ bound < R ∧ bound < U ∧\n      ramseyCongruentToInterval T R (Set.Ioo A B) ∧\n      ramseyCongruentToInterval T U {u₀} ∧ U = q*R\n\ndef wishpool_target_prop : Prop :=\n  ramseyIrrationalSpacings\n",
+    "state": "preparing",
+    "target_digest": "bbe8a49063af417b7807eee97dca1cca252c2cd250281186a8b9a8cdee687d6c"
+  },
+  "target_id": "proposition"
+}
